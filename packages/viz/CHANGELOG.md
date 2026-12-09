@@ -2,8 +2,9 @@
 
 ## Unreleased
 
-* Update Graphviz to 16.1.1.
-* Update Expat to 2.10.0.
+* Update emsdk to 7.0.4.
+* Update Graphviz to 16.1.3.
+* Update Expat to 2.11.0.
 
 ## 3.31.0
 

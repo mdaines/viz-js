@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 3.32.0
 
 * Update emsdk to 7.0.4.
 * Update Graphviz to 16.1.3.
